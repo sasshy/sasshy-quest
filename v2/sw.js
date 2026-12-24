@@ -1,4 +1,4 @@
-const CACHE = 'sasshy-v2-3.14.3';
+const CACHE = 'sasshy-v2-3.14.4';
 const APP_SHELL = ['./', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
